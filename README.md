@@ -7,6 +7,8 @@ LANChat is an offline, decentralized desktop messenger for macOS and Windows. Pe
 
 Useful on a ship, in a classroom, on temporary Wi-Fi, during an Internet outage, or on an airplane **if its network permits communication between passengers' devices**. Devices still need a shared local network; LANChat cannot communicate between disconnected computers or bypass access-point client isolation.
 
+[![Demonstration Video](https://img.shields.io/badge/Video-Demonstration-blue?style=flat-square&logo=youtube&logoColor=white)](./Demo.mp4)
+
 ## Run locally
 
 Install Node.js **24 or newer**, including npm. Dependency installation needs Internet access once; the installed application works without it.
